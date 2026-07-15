@@ -275,7 +275,7 @@ Corresponding author
 When using the dataset, notebook, or analytical framework, please cite the associated paper:
 
 ```bibtex
-@unpublished{herath2026data,
+@inproceedings{herath2026data,
   author = {
     Herath, Tharuka and
     Pratiwi, Nafisa and
@@ -292,36 +292,14 @@ When using the dataset, notebook, or analytical framework, please cite the assoc
     and Sustainable Development Goals:
     A Case Study from West Java, Indonesia
   },
-  year = {2026},
-  note = {Camera-ready manuscript},
-  url = {https://github.com/taiduydinh/sdg-bogor}
-}
-```
-
-To cite this repository directly, use:
-
-```bibtex
-@misc{sdgbogor2026,
-  author = {
-    Herath, Tharuka and
-    Pratiwi, Nafisa and
-    Dinh, Tai and
-    Siswara, Deri and
-    Nacar, Arielle Ariane and
-    Vandergert, Nayomi and
-    Indahwati and
-    Fitrianto, Anwar and
-    Yue, Wuyi
-  },
-  title = {
-    SDG-Bogor:
-    Dataset and Notebook for Village Development
-    and Sustainable Development Goals Assessment
+  booktitle = {
+    Proceedings of the 12th International Symposium on
+    Integrated Uncertainty in Knowledge Modelling and
+    Decision Making (IUKM 2026)
   },
   year = {2026},
-  publisher = {GitHub},
-  howpublished = {\url{https://github.com/taiduydinh/sdg-bogor}},
-  url = {https://github.com/taiduydinh/sdg-bogor}
+  note = {Accepted for publication},
+  url = {https://www.jaist.ac.jp/IUKM/IUKM2026/}
 }
 ```
 
